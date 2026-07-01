@@ -1,5 +1,5 @@
-# Set environment variables for MSCN Jira reminder script
-# Run this script in PowerShell before executing the Python script.
+# Set environment variables for the MSCN Jira reminder script.
+# Update the values below to match your own environment.
 
 $env:JIRA_BASE_URL = "https://daicompanies.atlassian.net"
 $env:JIRA_EMAIL = "your-jira-email@company.com"
